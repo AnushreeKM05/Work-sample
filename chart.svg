@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1040" height="480" fill="#ffffff"/>
+<text x="36" y="38" font-size="20" font-weight="700" fill="#111827">Referrals Lead Overall Hires per 100 Applications, but Not in Every Role</text>
+<text x="36" y="60" font-size="13" fill="#4b5563">Student job board applications (Jul–Sep 2026, n = 1,185 with known source; 15 unknown-source rows had 0 hires)</text>
+<text x="36" y="102" font-size="14" font-weight="700" fill="#1f2937">1. Overall Hires per 100 Applications</text>
+<text x="105" y="150" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Referral</text>
+<rect x="115" y="134" width="214.9" height="24" rx="4" fill="#1d4ed8"/>
+<text x="337.9" y="151" font-size="12" font-weight="600" fill="#111827">10.7 (13/121)</text>
+<text x="105" y="202" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Email</text>
+<rect x="115" y="186" width="162.5" height="24" rx="4" fill="#60a5fa"/>
+<text x="285.5" y="203" font-size="12" font-weight="600" fill="#111827">8.1 (13/160)</text>
+<text x="105" y="254" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Search</text>
+<rect x="115" y="238" width="113.9" height="24" rx="4" fill="#9ca3af"/>
+<text x="236.9" y="255" font-size="12" font-weight="600" fill="#111827">5.7 (25/439)</text>
+<text x="105" y="306" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">College</text>
+<rect x="115" y="290" width="67.3" height="24" rx="4" fill="#9ca3af"/>
+<text x="190.3" y="307" font-size="12" font-weight="600" fill="#111827">3.4 (7/208)</text>
+<text x="105" y="358" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Social</text>
+<rect x="115" y="342" width="46.7" height="24" rx="4" fill="#9ca3af"/>
+<text x="169.7" y="359" font-size="12" font-weight="600" fill="#111827">2.3 (6/257)</text>
+<line x1="470" y1="88" x2="470" y2="430" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="500" y="102" font-size="14" font-weight="700" fill="#1f2937">2. Hires per 100 Apps by Role Category (with hires/apps)</text>
+<text x="635.0" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#374151">Referral</text>
+<text x="715.0" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#374151">Email</text>
+<text x="795.0" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#374151">Search</text>
+<text x="875.0" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#374151">College</text>
+<text x="955.0" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#374151">Social</text>
+<text x="583" y="167" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Data</text>
+<rect x="597" y="142" width="76" height="40" rx="4" fill="#c7d2f0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="635.0" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">4.8</text>
+<text x="635.0" y="174" text-anchor="middle" font-size="10" fill="#111827">(1/21)</text>
+<rect x="677" y="142" width="76" height="40" rx="4" fill="#d7def2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="715.0" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">3.0</text>
+<text x="715.0" y="174" text-anchor="middle" font-size="10" fill="#111827">(1/33)</text>
+<rect x="757" y="142" width="76" height="40" rx="4" fill="#aebfec" stroke="#111827" stroke-width="2"/>
+<text x="795.0" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">7.4</text>
+<text x="795.0" y="174" text-anchor="middle" font-size="10" fill="#111827">(6/81)</text>
+<rect x="837" y="142" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="875.0" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="875.0" y="174" text-anchor="middle" font-size="10" fill="#111827">(0/34)</text>
+<rect x="917" y="142" width="76" height="40" rx="4" fill="#cad4f0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">4.4</text>
+<text x="955.0" y="174" text-anchor="middle" font-size="10" fill="#111827">(2/45)</text>
+<text x="583" y="211" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Design</text>
+<rect x="597" y="186" width="76" height="40" rx="4" fill="#1d4ed8" stroke="#111827" stroke-width="2"/>
+<text x="635.0" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">23.1</text>
+<text x="635.0" y="218" text-anchor="middle" font-size="10" fill="#ffffff">(3/13)</text>
+<rect x="677" y="186" width="76" height="40" rx="4" fill="#aebfec" stroke="#ffffff" stroke-width="1.5"/>
+<text x="715.0" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">7.4</text>
+<text x="715.0" y="218" text-anchor="middle" font-size="10" fill="#111827">(2/27)</text>
+<rect x="757" y="186" width="76" height="40" rx="4" fill="#90a8e8" stroke="#ffffff" stroke-width="1.5"/>
+<text x="795.0" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">10.6</text>
+<text x="795.0" y="218" text-anchor="middle" font-size="10" fill="#111827">(5/47)</text>
+<rect x="837" y="186" width="76" height="40" rx="4" fill="#b5c4ed" stroke="#ffffff" stroke-width="1.5"/>
+<text x="875.0" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">6.7</text>
+<text x="875.0" y="218" text-anchor="middle" font-size="10" fill="#111827">(2/30)</text>
+<rect x="917" y="186" width="76" height="40" rx="4" fill="#d6def2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">3.1</text>
+<text x="955.0" y="218" text-anchor="middle" font-size="10" fill="#111827">(1/32)</text>
+<text x="583" y="255" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Finance</text>
+<rect x="597" y="230" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="635.0" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="635.0" y="262" text-anchor="middle" font-size="10" fill="#111827">(0/8)</text>
+<rect x="677" y="230" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="715.0" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="715.0" y="262" text-anchor="middle" font-size="10" fill="#111827">(0/11)</text>
+<rect x="757" y="230" width="76" height="40" rx="4" fill="#d8dff2" stroke="#111827" stroke-width="2"/>
+<text x="795.0" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">2.9</text>
+<text x="795.0" y="262" text-anchor="middle" font-size="10" fill="#111827">(1/34)</text>
+<rect x="837" y="230" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="875.0" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="875.0" y="262" text-anchor="middle" font-size="10" fill="#111827">(0/20)</text>
+<rect x="917" y="230" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="955.0" y="262" text-anchor="middle" font-size="10" fill="#111827">(0/27)</text>
+<text x="583" y="299" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Marketing</text>
+<rect x="597" y="274" width="76" height="40" rx="4" fill="#2554d9" stroke="#111827" stroke-width="2"/>
+<text x="635.0" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">22.2</text>
+<text x="635.0" y="306" text-anchor="middle" font-size="10" fill="#ffffff">(4/18)</text>
+<rect x="677" y="274" width="76" height="40" rx="4" fill="#6485e2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="715.0" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">15.4</text>
+<text x="715.0" y="306" text-anchor="middle" font-size="10" fill="#ffffff">(4/26)</text>
+<rect x="757" y="274" width="76" height="40" rx="4" fill="#d0d9f1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="795.0" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">3.8</text>
+<text x="795.0" y="306" text-anchor="middle" font-size="10" fill="#111827">(3/79)</text>
+<rect x="837" y="274" width="76" height="40" rx="4" fill="#c0ccef" stroke="#ffffff" stroke-width="1.5"/>
+<text x="875.0" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">5.6</text>
+<text x="875.0" y="306" text-anchor="middle" font-size="10" fill="#111827">(2/36)</text>
+<rect x="917" y="274" width="76" height="40" rx="4" fill="#cdd7f1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">4.1</text>
+<text x="955.0" y="306" text-anchor="middle" font-size="10" fill="#111827">(2/49)</text>
+<text x="583" y="343" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Operations</text>
+<rect x="597" y="318" width="76" height="40" rx="4" fill="#8ca4e8" stroke="#ffffff" stroke-width="1.5"/>
+<text x="635.0" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">11.1</text>
+<text x="635.0" y="350" text-anchor="middle" font-size="10" fill="#ffffff">(2/18)</text>
+<rect x="677" y="318" width="76" height="40" rx="4" fill="#c2ceef" stroke="#ffffff" stroke-width="1.5"/>
+<text x="715.0" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">5.3</text>
+<text x="715.0" y="350" text-anchor="middle" font-size="10" fill="#111827">(1/19)</text>
+<rect x="757" y="318" width="76" height="40" rx="4" fill="#becbef" stroke="#ffffff" stroke-width="1.5"/>
+<text x="795.0" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">5.8</text>
+<text x="795.0" y="350" text-anchor="middle" font-size="10" fill="#111827">(3/52)</text>
+<rect x="837" y="318" width="76" height="40" rx="4" fill="#3a64dc" stroke="#111827" stroke-width="2"/>
+<text x="875.0" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">20.0</text>
+<text x="875.0" y="350" text-anchor="middle" font-size="10" fill="#ffffff">(3/15)</text>
+<rect x="917" y="318" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="955.0" y="350" text-anchor="middle" font-size="10" fill="#111827">(0/33)</text>
+<text x="583" y="387" text-anchor="end" font-size="13" font-weight="600" fill="#1f2937">Software</text>
+<rect x="597" y="362" width="76" height="40" rx="4" fill="#b2c2ed" stroke="#ffffff" stroke-width="1.5"/>
+<text x="635.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">7.0</text>
+<text x="635.0" y="394" text-anchor="middle" font-size="10" fill="#111827">(3/43)</text>
+<rect x="677" y="362" width="76" height="40" rx="4" fill="#8aa2e7" stroke="#111827" stroke-width="2"/>
+<text x="715.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">11.4</text>
+<text x="715.0" y="394" text-anchor="middle" font-size="10" fill="#ffffff">(5/44)</text>
+<rect x="757" y="362" width="76" height="40" rx="4" fill="#c7d2f0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="795.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">4.8</text>
+<text x="795.0" y="394" text-anchor="middle" font-size="10" fill="#111827">(7/146)</text>
+<rect x="837" y="362" width="76" height="40" rx="4" fill="#f3f4f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="875.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">0.0</text>
+<text x="875.0" y="394" text-anchor="middle" font-size="10" fill="#111827">(0/73)</text>
+<rect x="917" y="362" width="76" height="40" rx="4" fill="#e6eaf4" stroke="#ffffff" stroke-width="1.5"/>
+<text x="955.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">1.4</text>
+<text x="955.0" y="394" text-anchor="middle" font-size="10" fill="#111827">(1/71)</text>
+<text x="500" y="426" font-size="11" fill="#4b5563">Dark outline marks the highest-rate source in each role. Small cells (e.g., Finance, n = 8–34) have wide uncertainty.</text>
+<text x="36" y="458" font-size="11" fill="#6b7280">Source: Cleaned job-board-applications.csv (6 exact duplicates removed; work_mode standardized; blank sources labeled unknown).</text>
+</svg>
